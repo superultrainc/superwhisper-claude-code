@@ -1,6 +1,6 @@
 {
   "name": "superwhisper",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Superwhisper voice integration - get voice notifications when tasks complete. Speak your next command immediately after Claude finishes.",
   "author": {
     "name": "Superwhisper",

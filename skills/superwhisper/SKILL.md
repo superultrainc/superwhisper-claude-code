@@ -1,7 +1,8 @@
 ---
 name: superwhisper
 description: Toggle Superwhisper agent integration (on/off/toggle)
-args: on|off or empty to toggle
+argument-hint: on|off (empty toggles)
+disable-model-invocation: true
 ---
 
 Run this bash command exactly:

@@ -63,6 +63,10 @@ superwhisper-claude-code/
 3. You respond by voice, typing or selecting an option
 4. The agent starts working away again
 
+## Recordings and transcripts
+
+The `superwhisper-history` skill teaches Claude the [`superwhisper` CLI](https://github.com/superultrainc/superwhisper-cli-release), so prompts like "summarize my last 3 recordings" or "what did I dictate about the launch?" read your history. If the CLI isn't installed, Claude asks before installing it.
+
 ## Verification
 
 To verify the plugin is loaded, run `/hooks` in Claude Code to see registered hooks.
